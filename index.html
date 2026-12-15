@@ -78,6 +78,7 @@
 </script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏪</text></svg>">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/i18n.js" defer></script>
 <script src="js/api-config.js"></script>
 <script src="js/products.js" defer></script>
 <script src="js/prices.js" defer></script>
@@ -129,8 +130,8 @@
 <!-- TOP BAR -->
 <div class="topbar">
   <div class="container">
-    <span>🏪 CÔNG TY TNHH XD & TM TRẦN HỮU MINH - MST: 0201961941</span>
-    <span class="hotline">📞 Hotline: <strong>0378.679.633</strong></span>
+    <span class="i18n" data-en="🏪 TRAN HUU MINH CONSTRUCTION &amp; TRADE CO., LTD - Tax code: 0201961941" data-zh="🏪 陈友明建筑贸易有限公司 - 税号:0201961941">🏪 CÔNG TY TNHH XD & TM TRẦN HỮU MINH - MST: 0201961941</span>
+    <span class="hotline"><span class="i18n" data-en="📞 Hotline: " data-zh="📞 热线: ">📞 Hotline: </span><strong>0378.679.633</strong></span>
     <span class="topbar-social"><a href="https://zalo.me/0378679633" target="_blank" rel="noopener" style="color:#0068ff;font-weight:600">💬 Zalo</a></span>
   </div>
 </div>
@@ -142,7 +143,7 @@
       <div class="logo-icon">🏪</div>
       <div class="logo-text">
         <h1><span>HỮU</span> MINH</h1>
-        <div class="slogan">Sơn Bả Chống Thấm Thiết Bị Điện Nước</div>
+        <div class="slogan i18n" data-en="Paint · Putty · Waterproofing · Electrical &amp; Water Equipment" data-zh="油漆 腻子 防水 水电设备">Sơn Bả Chống Thấm Thiết Bị Điện Nước</div>
       </div>
     </div>
     <div class="header-search">
@@ -156,26 +157,26 @@
   <div class="container">
     <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu">☰</button>
     <ul class="nav-list" id="navList">
-      <li><a href="#home">🏠 Trang chủ</a></li>
-      <li><a href="#products" onclick="return false" class="nav-prod">📦 Sản phẩm ▾</a>
+      <li><a href="#home" class="i18n" data-en="🏠 Home" data-zh="🏠 首页">🏠 Trang chủ</a></li>
+      <li><a href="#products" onclick="return false" class="nav-prod i18n" data-en="📦 Products ▾" data-zh="📦 产品 ▾">📦 Sản phẩm ▾</a>
         <div class="nav-dropdown" id="brandDropdown">
-          <a href="brands/munich.html">⭐ Giới thiệu Munich</a>
-          <a href="san-pham-munich.html">🛒 Sản phẩm Munich chi tiết</a>
-          <a href="bang-gia-munich.html">💰 Bảng giá Munich</a>
-          <a href="tro-thanh-dai-ly.html">🤝 Trở thành đại lý</a>
-          <a href="https://zalo.me/s/1537055318513872836/" target="_blank" rel="noopener">📱 Mini App đặt hàng</a>
+          <a href="brands/munich.html" class="i18n" data-en="⭐ About Munich" data-zh="⭐ Munich 品牌介绍">⭐ Giới thiệu Munich</a>
+          <a href="san-pham-munich.html" class="i18n" data-en="🛒 Munich Products" data-zh="🛒 Munich 产品详情">🛒 Sản phẩm Munich chi tiết</a>
+          <a href="bang-gia-munich.html" class="i18n" data-en="💰 Munich Price List" data-zh="💰 Munich 价格表">💰 Bảng giá Munich</a>
+          <a href="tro-thanh-dai-ly.html" class="i18n" data-en="🤝 Become a Dealer" data-zh="🤝 成为代理商">🤝 Trở thành đại lý</a>
+          <a href="https://zalo.me/s/1537055318513872836/" target="_blank" rel="noopener" class="i18n" data-en="📱 Order Mini App" data-zh="📱 订购小程序">📱 Mini App đặt hàng</a>
         </div>
       </li>
-      <li><a href="#quote">📋 Báo giá</a></li>
-      <li><a href="tinh-toan.html">🧮 Tính toán</a></li>
-      <li><a href="huong-dan-thi-cong.html">🛠️ Hướng dẫn thi công</a></li>
-      <li><a href="#projects">🏗️ Dự án</a></li>
-      <li><a href="blog/">📝 Blog</a></li>
-      <li><a href="gallery.html">📸 Gallery</a></li>
-      <li><a href="lien-he.html">📞 Liên hệ</a></li>
-      <li><a href="ho-so-nang-luc/">📄 Hồ sơ năng lực</a></li>
-      <li><a href="#contact">📞 Liên hệ nhanh</a></li>
-      <li style="border-top:1px solid var(--border);margin-top:4px;padding-top:4px"><a href="#" onclick="toggleNav();return false;">✕ Đóng</a></li>
+      <li><a href="#quote" class="i18n" data-en="📋 Get a Quote" data-zh="📋 获取报价">📋 Báo giá</a></li>
+      <li><a href="tinh-toan.html" class="i18n" data-en="🧮 Calculator" data-zh="🧮 计算工具">🧮 Tính toán</a></li>
+      <li><a href="huong-dan-thi-cong.html" class="i18n" data-en="🛠️ Installation Guide" data-zh="🛠️ 施工指南">🛠️ Hướng dẫn thi công</a></li>
+      <li><a href="#projects" class="i18n" data-en="🏗️ Projects" data-zh="🏗️ 工程项目">🏗️ Dự án</a></li>
+      <li><a href="blog/" class="i18n" data-en="📝 Blog" data-zh="📝 博客">📝 Blog</a></li>
+      <li><a href="gallery.html" class="i18n" data-en="📸 Gallery" data-zh="📸 图库">📸 Gallery</a></li>
+      <li><a href="lien-he.html" class="i18n" data-en="📞 Contact" data-zh="📞 联系我们">📞 Liên hệ</a></li>
+      <li><a href="ho-so-nang-luc/" class="i18n" data-en="📄 Company Profile" data-zh="📄 企业简介">📄 Hồ sơ năng lực</a></li>
+      <li><a href="#contact" class="i18n" data-en="📞 Quick Contact" data-zh="📞 快速联系">📞 Liên hệ nhanh</a></li>
+      <li style="border-top:1px solid var(--border);margin-top:4px;padding-top:4px"><a href="#" onclick="toggleNav();return false;" class="i18n" data-en="✕ Close" data-zh="✕ 关闭">✕ Đóng</a></li>
     </ul>
   </div>
 </nav>
@@ -184,19 +185,19 @@
 <section class="hero">
   <div class="container">
     <div class="hero-content">
-      <h2>Thách thức mọi nguồn nước <span>MUNICH</span></h2>
-      <p>Nhà phân phối <strong>chính thức MUNICH</strong> — mạnh tại Hải Phòng, Hải Dương, Quảng Ninh, giao hàng toàn quốc</p>
-      <p style="font-size:14px;color:rgba(255,255,255,0.9);margin-top:-10px;font-weight:700;">🏗️ Thi công trọn gói — Vật liệu + Nhân công — Chiết khấu đến 50% cho đại lý/thợ</p>
-      <a href="#contact" class="btn">📞 Liên hệ tư vấn miễn phí</a>
+      <h2 class="i18n" data-en="Conquering Every Water Challenge <span>MUNICH</span>" data-zh="挑战一切渗水难题 <span>MUNICH</span>">Thách thức mọi nguồn nước <span>MUNICH</span></h2>
+      <p class="i18n" data-en="<strong>Official MUNICH Distributor</strong> — strong presence in Hai Phong, Hai Duong, Quang Ninh, nationwide delivery" data-zh="<strong>MUNICH 官方授权经销商</strong> —— 深耕海防、海阳、广宁，全国送货">Nhà phân phối <strong>chính thức MUNICH</strong> — mạnh tại Hải Phòng, Hải Dương, Quảng Ninh, giao hàng toàn quốc</p>
+      <p style="font-size:14px;color:rgba(255,255,255,0.9);margin-top:-10px;font-weight:700;" class="i18n" data-en="🏗️ Full-package Installation — Materials + Labor — Up to 50% discount for dealers/contractors" data-zh="🏗️ 一条龙施工 — 材料+人工 — 经销商/工匠最高享5折优惠">🏗️ Thi công trọn gói — Vật liệu + Nhân công — Chiết khấu đến 50% cho đại lý/thợ</p>
+      <a href="#contact" class="btn i18n" data-en="📞 Free Consultation" data-zh="📞 免费咨询">📞 Liên hệ tư vấn miễn phí</a>
     </div>
     <div class="brand-strip">
-      <span class="brand-tag bt-munich">⭐ NPP CHÍNH THỨC MUNICH</span>
+      <span class="brand-tag bt-munich i18n" data-en="⭐ OFFICIAL MUNICH DISTRIBUTOR" data-zh="⭐ MUNICH 官方授权经销商">⭐ NPP CHÍNH THỨC MUNICH</span>
     </div>
     <div class="stats-row">
-      <div class="stat-circle"><span class="num">2019</span><span class="lbl">Năm thành lập</span></div>
-      <div class="stat-circle"><span class="num">43+</span><span class="lbl">Sản phẩm Munich chính hãng</span></div>
-      <div class="stat-circle"><span class="num">HP-HD-QN</span><span class="lbl">Khu vực phục vụ chính</span></div>
-      <div class="stat-circle"><span class="num">2 năm</span><span class="lbl">Bảo hành thi công</span></div>
+      <div class="stat-circle"><span class="num">2019</span><span class="lbl i18n" data-en="Year Founded" data-zh="成立年份">Năm thành lập</span></div>
+      <div class="stat-circle"><span class="num">43+</span><span class="lbl i18n" data-en="Genuine Munich Products" data-zh="正品 Munich 产品">Sản phẩm Munich chính hãng</span></div>
+      <div class="stat-circle"><span class="num">HP-HD-QN</span><span class="lbl i18n" data-en="Main Service Area" data-zh="主要服务地区">Khu vực phục vụ chính</span></div>
+      <div class="stat-circle"><span class="num i18n" data-en="2 years" data-zh="2年">2 năm</span><span class="lbl i18n" data-en="Installation Warranty" data-zh="施工保修">Bảo hành thi công</span></div>
     </div>
   </div>
 </section>
@@ -206,26 +207,26 @@
 
   <!-- HOME -->
   <section id="home" class="section active-section">
-    <h2 class="section-title">🏆 Nhà phân phối chính thức MUNICH</h2>
+    <h2 class="section-title i18n" data-en="🏆 Official MUNICH Distributor" data-zh="🏆 MUNICH 官方授权经销商">🏆 Nhà phân phối chính thức MUNICH</h2>
     <div id="brandGrid" class="brand-grid"></div>
   </section>
 
   <!-- SEARCH RESULT -->
   <section id="search-section" class="section">
-    <h2 id="searchTitle" class="section-title">🔍 Kết quả tìm kiếm</h2>
+    <h2 id="searchTitle" class="section-title i18n" data-en="🔍 Search Results" data-zh="🔍 搜索结果">🔍 Kết quả tìm kiếm</h2>
     <div id="searchGrid" class="cat-products active"></div>
   </section>
 
   <!-- BRAND SECTIONS -->
   <section id="munich-section" class="section">
-    <div class="brand-head bh-munich"><h2>⭐ Munich - Chống thấm & Sơn công nghiệp</h2><p>Phân phối chính thức - Công ty Cổ phần Vật liệu Chống thấm Công nghệ Cao Munich</p></div>
+    <div class="brand-head bh-munich"><h2 class="i18n" data-en="⭐ Munich - Waterproofing &amp; Industrial Paint" data-zh="⭐ Munich - 防水与工业涂料">⭐ Munich - Chống thấm & Sơn công nghiệp</h2><p class="i18n" data-en="Official distributor - Munich High-Tech Waterproofing Materials JSC" data-zh="官方经销商 - Munich高科技防水材料股份公司">Phân phối chính thức - Công ty Cổ phần Vật liệu Chống thấm Công nghệ Cao Munich</p></div>
     <div class="brand-content"></div>
   </section>
 
   <!-- PROJECTS -->
   <section id="projects" class="section">
-    <h2 class="section-title">🏗️ Dự án tiêu biểu</h2>
-    <p class="note">Một số công trình đã thi công bởi Trần Hữu Minh</p>
+    <h2 class="section-title i18n" data-en="🏗️ Featured Projects" data-zh="🏗️ 代表性工程">🏗️ Dự án tiêu biểu</h2>
+    <p class="note i18n" data-en="Some projects completed by Tran Huu Minh" data-zh="部分由陈友明承建的工程案例">Một số công trình đã thi công bởi Trần Hữu Minh</p>
     <div class="proj-gallery">
       <div class="proj-item"><img src="images/projects/tai-lieu-4.jpg" alt="Công trình" loading="lazy"></div>
       <div class="proj-item"><img src="images/projects/tai-lieu-5.jpg" alt="Công trình" loading="lazy"></div>
@@ -249,12 +250,24 @@
 
 <!-- QUOTE FORM -->
     <section id="quote" class="section">
-    <h2 class="section-title">📋 Yêu cầu báo giá nhanh</h2>
-    <p class="note">Hỏi MS MÂY — trả lời tự động về sản phẩm & giá cả!</p>
+    <h2 class="section-title i18n" data-en="📋 Quick Quote Request" data-zh="📋 快速报价请求">📋 Yêu cầu báo giá nhanh</h2>
+    <p class="note i18n" data-en="Ask MS MÂY — automatic answers about products &amp; prices!" data-zh="咨询 MS MÂY —— 自动解答产品与价格问题!">Hỏi MS MÂY — trả lời tự động về sản phẩm & giá cả!</p>
     <div class="quote-section">
       <div class="quote-chat">
         <div id="quote-chat-msgs" class="quote-chat-msgs">
-          <div class="msg msg-may">
+          <div class="msg msg-may i18n" data-en="<strong>☁️ MS MÂY:</strong> Hi there! I'm MS MÂY — the assistant of Tran Huu Minh Construction Materials.<br><br>
+            I can help you with:<br>
+            • ⭐ Munich paint &amp; waterproofing quotes<br>
+            • 🛡️ Waterproofing products<br>
+            • 🔧 Electrical &amp; water equipment<br>
+            • 💰 Discounts for contractors/workers<br><br>
+            <em style=&quot;font-size:12px;color:#666;&quot;>Type your question below!</em>" data-zh="<strong>☁️ MS MÂY:</strong> 您好！我是 MS MÂY —— 陈友明建材的助手。<br><br>
+            我可以帮您:<br>
+            • ⭐ Munich 油漆与防水报价<br>
+            • 🛡️ 防水产品<br>
+            • 🔧 水电设备<br>
+            • 💰 工匠/包工优惠折扣<br><br>
+            <em style=&quot;font-size:12px;color:#666;&quot;>请在下方输入您的问题!</em>">
             <strong>☁️ MS MÂY:</strong> Chào bạn! Mình là MS MÂY — trợ lý của VLHT Trần Hữu Minh.<br><br>
             Mình có thể giúp bạn:<br>
             • ⭐ Báo giá sơn & chống thấm Munich<br>
@@ -265,13 +278,13 @@
           </div>
         </div>
         <div class="quote-chat-input">
-          <input type="text" id="quote-chat-input" placeholder="Nhập sản phẩm cần báo giá..." 
+          <input type="text" id="quote-chat-input" placeholder="Nhập sản phẩm cần báo giá..."
                  onkeydown="if(event.key==='Enter'){sendQuoteChat()}">
-          <button onclick="sendQuoteChat()" id="quote-chat-btn">Gửi</button>
+          <button onclick="sendQuoteChat()" id="quote-chat-btn" class="i18n" data-en="Send" data-zh="发送">Gửi</button>
         </div>
       </div>
       <div style="text-align:center;margin-top:10px;font-size:13px;color:#666;">
-        ⏰ Liên hệ trực tiếp: <strong>0378.679.633</strong> | 💬 <a href="https://zalo.me/0378679633" style="color:#0068ff">Zalo</a>
+        <span class="i18n" data-en="⏰ Direct contact: " data-zh="⏰ 直接联系: ">⏰ Liên hệ trực tiếp: </span><strong>0378.679.633</strong> | 💬 <a href="https://zalo.me/0378679633" style="color:#0068ff">Zalo</a>
       </div>
     </div>
   </section>
@@ -280,25 +293,25 @@
 <!-- FORM DAT HANG MUNICH -->
 <section id="order-section" style="background:#fff5f5;border:2px solid #e74c3c;border-radius:16px;padding:30px;margin:20px auto;max-width:650px;">
 <div style="text-align:center;margin-bottom:5px;">
-<span style="background:#e74c3c;color:white;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">⭐ CHỦ LỰC</span>
+<span style="background:#e74c3c;color:white;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;" class="i18n" data-en="⭐ FLAGSHIP" data-zh="⭐ 主打产品">⭐ CHỦ LỰC</span>
 </div>
-<h2 style="text-align:center;color:#c0392b;margin:5px 0;">🔥 ĐẶT HÀNG MUNICH</h2>
-<p style="text-align:center;font-size:14px;color:#666;margin-bottom:20px;">Chiết khấu lên đến <strong style="color:#e74c3c;">50%</strong> cho đơn hàng lớn</p>
+<h2 style="text-align:center;color:#c0392b;margin:5px 0;" class="i18n" data-en="🔥 ORDER MUNICH" data-zh="🔥 订购 MUNICH">🔥 ĐẶT HÀNG MUNICH</h2>
+<p style="text-align:center;font-size:14px;color:#666;margin-bottom:20px;" class="i18n" data-en="Discount up to <strong style=&quot;color:#e74c3c;&quot;>50%</strong> for large orders" data-zh="大额订单优惠高达 <strong style=&quot;color:#e74c3c;&quot;>50%</strong>">Chiết khấu lên đến <strong style="color:#e74c3c;">50%</strong> cho đơn hàng lớn</p>
 
 <div class="cta-contact" style="text-align:center;padding:18px;background:#e8f4fd;border-radius:12px;margin-top:10px">
-<p style="margin:0 0 10px;font-weight:700;color:#c0392b">☎️ Gọi điện hoặc 💬 nhắn Zalo để được tư vấn &amp; báo giá trực tiếp</p>
-<a href="tel:0378679633" style="display:block;background:#e74c3c;color:#fff;padding:15px;border-radius:10px;font-size:17px;font-weight:700;text-decoration:none">📞 GỌI NGAY: 0378.679.633</a>
-<a href="https://zalo.me/0378679633" style="display:block;background:#0068ff;color:#fff;padding:13px;border-radius:10px;font-size:16px;font-weight:700;text-decoration:none;margin-top:8px">💬 NHẮN ZALO: 0378.679.633</a>
+<p style="margin:0 0 10px;font-weight:700;color:#c0392b" class="i18n" data-en="☎️ Call or 💬 message Zalo for direct consultation &amp; pricing" data-zh="☎️ 致电或 💬 发送 Zalo 消息获取直接咨询与报价">☎️ Gọi điện hoặc 💬 nhắn Zalo để được tư vấn &amp; báo giá trực tiếp</p>
+<a href="tel:0378679633" style="display:block;background:#e74c3c;color:#fff;padding:15px;border-radius:10px;font-size:17px;font-weight:700;text-decoration:none" class="i18n" data-en="📞 CALL NOW: 0378.679.633" data-zh="📞 立即致电: 0378.679.633">📞 GỌI NGAY: 0378.679.633</a>
+<a href="https://zalo.me/0378679633" style="display:block;background:#0068ff;color:#fff;padding:13px;border-radius:10px;font-size:16px;font-weight:700;text-decoration:none;margin-top:8px" class="i18n" data-en="💬 MESSAGE ZALO: 0378.679.633" data-zh="💬 发送 Zalo 消息: 0378.679.633">💬 NHẮN ZALO: 0378.679.633</a>
 </div>
-<div id="orderResult" style="display:none;padding:15px;background:#d4edda;border-radius:8px;text-align:center;font-weight:700;color:#155724;margin-top:10px;">
+<div id="orderResult" style="display:none;padding:15px;background:#d4edda;border-radius:8px;text-align:center;font-weight:700;color:#155724;margin-top:10px;" class="i18n" data-en="✅ Order received! <strong>0378.679.633</strong> will call you back to confirm shortly." data-zh="✅ 已收到订单! <strong>0378.679.633</strong> 将尽快回电确认。">
 ✅ Đã nhận đơn hàng! <strong>0378.679.633</strong> sẽ gọi lại xác nhận ngay.
 </div>
 <div id="crosssellPopup" style="display:none;margin-top:10px;padding:15px;background:#fff3e0;border:2px solid #ff9800;border-radius:10px;text-align:center;">
-<strong style="color:#e65100;">🎯 COMBO TIẾT KIỆM</strong>
-<p style="margin:8px 0;font-size:13px;color:#555;">Mua thêm sơn lót hoặc phụ gia — giảm thêm <strong style="color:#e65100;">10%</strong> combo!</p>
-<button onclick="window.location.href='#order-section'" style="background:#ff9800;color:white;border:none;padding:10px 20px;border-radius:6px;font-weight:700;cursor:pointer;">🔥 XEM COMBO</button>
+<strong style="color:#e65100;" class="i18n" data-en="🎯 COMBO SAVINGS" data-zh="🎯 组合优惠">🎯 COMBO TIẾT KIỆM</strong>
+<p style="margin:8px 0;font-size:13px;color:#555;" class="i18n" data-en="Add primer or additives — get an extra <strong style=&quot;color:#e65100;&quot;>10%</strong> combo discount!" data-zh="加购底漆或助剂 —— 再享 <strong style=&quot;color:#e65100;&quot;>10%</strong> 组合优惠!">Mua thêm sơn lót hoặc phụ gia — giảm thêm <strong style="color:#e65100;">10%</strong> combo!</p>
+<button onclick="window.location.href='#order-section'" style="background:#ff9800;color:white;border:none;padding:10px 20px;border-radius:6px;font-weight:700;cursor:pointer;" class="i18n" data-en="🔥 VIEW COMBO" data-zh="🔥 查看组合">🔥 XEM COMBO</button>
 </div>
-<p style="text-align:center;font-size:12px;color:#999;margin-top:8px;">🔒 Bảo mật thông tin. Giao hàng nhanh tại Hải Phòng.</p>
+<p style="text-align:center;font-size:12px;color:#999;margin-top:8px;" class="i18n" data-en="🔒 Information secured. Fast delivery in Hai Phong." data-zh="🔒 信息保密。海防市快速送货。">🔒 Bảo mật thông tin. Giao hàng nhanh tại Hải Phòng.</p>
 </section>
 
 <script>
@@ -373,15 +386,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- FORM BAO GIA -->
 <section id="quote-fast" style="background:#e8f4fd;border-radius:12px;padding:25px;margin:20px auto;max-width:600px;">
-<h2 style="text-align:center;color:#c0392b;margin-top:0;">📞 GỌI ĐIỆN / ZALO ĐỂ ĐƯỢC TƯ VẤN</h2>
-<p style="text-align:center;color:#c0392b;font-weight:700;">👇 Gọi trực tiếp để được tư vấn nhanh nhất!</p>
+<h2 style="text-align:center;color:#c0392b;margin-top:0;" class="i18n" data-en="📞 CALL / ZALO FOR CONSULTATION" data-zh="📞 致电 / ZALO 咨询">📞 GỌI ĐIỆN / ZALO ĐỂ ĐƯỢC TƯ VẤN</h2>
+<p style="text-align:center;color:#c0392b;font-weight:700;" class="i18n" data-en="👇 Call directly for the fastest consultation!" data-zh="👇 直接致电获取最快咨询!">👇 Gọi trực tiếp để được tư vấn nhanh nhất!</p>
 <div class="cta-contact" style="text-align:center;padding:18px;background:#e8f4fd;border-radius:12px;margin-top:10px">
-<p style="margin:0 0 10px;font-weight:700;color:#c0392b">☎️ Gọi điện hoặc 💬 nhắn Zalo để được tư vấn &amp; báo giá trực tiếp</p>
-<a href="tel:0378679633" style="display:block;background:#e74c3c;color:#fff;padding:15px;border-radius:10px;font-size:17px;font-weight:700;text-decoration:none">📞 GỌI NGAY: 0378.679.633</a>
-<a href="https://zalo.me/0378679633" style="display:block;background:#0068ff;color:#fff;padding:13px;border-radius:10px;font-size:16px;font-weight:700;text-decoration:none;margin-top:8px">💬 NHẮN ZALO: 0378.679.633</a>
+<p style="margin:0 0 10px;font-weight:700;color:#c0392b" class="i18n" data-en="☎️ Call or 💬 message Zalo for direct consultation &amp; pricing" data-zh="☎️ 致电或 💬 发送 Zalo 消息获取直接咨询与报价">☎️ Gọi điện hoặc 💬 nhắn Zalo để được tư vấn &amp; báo giá trực tiếp</p>
+<a href="tel:0378679633" style="display:block;background:#e74c3c;color:#fff;padding:15px;border-radius:10px;font-size:17px;font-weight:700;text-decoration:none" class="i18n" data-en="📞 CALL NOW: 0378.679.633" data-zh="📞 立即致电: 0378.679.633">📞 GỌI NGAY: 0378.679.633</a>
+<a href="https://zalo.me/0378679633" style="display:block;background:#0068ff;color:#fff;padding:13px;border-radius:10px;font-size:16px;font-weight:700;text-decoration:none;margin-top:8px" class="i18n" data-en="💬 MESSAGE ZALO: 0378.679.633" data-zh="💬 发送 Zalo 消息: 0378.679.633">💬 NHẮN ZALO: 0378.679.633</a>
 </div>
-<div id="formResult" style="display:none;padding:15px;background:#d4edda;border-radius:8px;text-align:center;font-weight:700;color:#155724;">✅ Đã nhận! Chúng tôi sẽ gọi lại ngay. Hotline: <a href="tel:0378679633" style="color:#155724;">0378.679.633</a></div>
-<p style="text-align:center;font-size:12px;color:#999;">🔒 Bảo mật thông tin. Cam kết không spam.</p>
+<div id="formResult" style="display:none;padding:15px;background:#d4edda;border-radius:8px;text-align:center;font-weight:700;color:#155724;" class="i18n" data-en="✅ Received! We will call you back right away. Hotline: <a href=&quot;tel:0378679633&quot; style=&quot;color:#155724;&quot;>0378.679.633</a>" data-zh="✅ 已收到! 我们会尽快回电。热线: <a href=&quot;tel:0378679633&quot; style=&quot;color:#155724;&quot;>0378.679.633</a>">✅ Đã nhận! Chúng tôi sẽ gọi lại ngay. Hotline: <a href="tel:0378679633" style="color:#155724;">0378.679.633</a></div>
+<p style="text-align:center;font-size:12px;color:#999;" class="i18n" data-en="🔒 Information secured. No spam, guaranteed." data-zh="🔒 信息保密。承诺不发垃圾信息。">🔒 Bảo mật thông tin. Cam kết không spam.</p>
 </section>
 <script src="js/api-config.js"></script>
 <script>
@@ -398,18 +411,18 @@ document.getElementById('priceForm').style.display='none';document.getElementByI
   </section>
 
   <section id="contact" class="section">
-    <h2 class="section-title">📞 Liên hệ</h2>
+    <h2 class="section-title i18n" data-en="📞 Contact" data-zh="📞 联系我们">📞 Liên hệ</h2>
     <div class="contact-grid">
-      <div class="contact-card"><h3>📍 Trụ sở chính</h3><p>TDP Quyết Tiến, P. Nam Đồ Sơn, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.747392,106.717048" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)">📍 Xem bản đồ</a></p></div>
-      <div class="contact-card"><h3>🏪 Chi nhánh 1</h3><p>1434 Phạm Văn Đồng, P. Nam Đồ Sơn, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.753080,106.749645" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)">📍 Xem bản đồ</a></p></div>
-      <div class="contact-card"><h3>🏪 Chi nhánh 2</h3><p>Thôn Hà Hương, Xã Vĩnh Hòa, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.703218,106.433465" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)">📍 Xem bản đồ</a></p></div>
+      <div class="contact-card"><h3 class="i18n" data-en="📍 Head Office" data-zh="📍 总部">📍 Trụ sở chính</h3><p>TDP Quyết Tiến, P. Nam Đồ Sơn, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.747392,106.717048" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)" class="i18n" data-en="📍 View map" data-zh="📍 查看地图">📍 Xem bản đồ</a></p></div>
+      <div class="contact-card"><h3 class="i18n" data-en="🏪 Branch 1" data-zh="🏪 分店 1">🏪 Chi nhánh 1</h3><p>1434 Phạm Văn Đồng, P. Nam Đồ Sơn, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.753080,106.749645" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)" class="i18n" data-en="📍 View map" data-zh="📍 查看地图">📍 Xem bản đồ</a></p></div>
+      <div class="contact-card"><h3 class="i18n" data-en="🏪 Branch 2" data-zh="🏪 分店 2">🏪 Chi nhánh 2</h3><p>Thôn Hà Hương, Xã Vĩnh Hòa, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.703218,106.433465" target="_blank" rel="noopener" style="font-size:13px;color:var(--accent)" class="i18n" data-en="📍 View map" data-zh="📍 查看地图">📍 Xem bản đồ</a></p></div>
       <div class="contact-card wide">
-        <div class="crow"><span class="lb">📞 Điện thoại:</span> <strong>0378.679.633</strong></div>
+        <div class="crow"><span class="lb i18n" data-en="📞 Phone:" data-zh="📞 电话:">📞 Điện thoại:</span> <strong>0378.679.633</strong></div>
         <div class="crow"><span class="lb">💬 Zalo:</span> <strong>0378.679.633</strong></div>
-        <div class="crow"><span class="lb">🌐 Website:</span> <strong><a href="https://tranhuuminhvlxd.id.vn" style="color:var(--accent)">tranhuuminhvlxd.id.vn</a></strong></div>
-        <div class="crow"><span class="lb">🏢 Công ty:</span> CÔNG TY TNHH XD & TM TRẦN HỮU MINH</div>
-        <div class="crow"><span class="lb">📋 Mã số thuế:</span> 0201961941</div>
-  
+        <div class="crow"><span class="lb i18n" data-en="🌐 Website:" data-zh="🌐 网站:">🌐 Website:</span> <strong><a href="https://tranhuuminhvlxd.id.vn" style="color:var(--accent)">tranhuuminhvlxd.id.vn</a></strong></div>
+        <div class="crow"><span class="lb i18n" data-en="🏢 Company:" data-zh="🏢 公司:">🏢 Công ty:</span> <span class="i18n" data-en="TRAN HUU MINH CONSTRUCTION &amp; TRADE CO., LTD" data-zh="陈友明建筑贸易有限公司">CÔNG TY TNHH XD & TM TRẦN HỮU MINH</span></div>
+        <div class="crow"><span class="lb i18n" data-en="📋 Tax code:" data-zh="📋 税号:">📋 Mã số thuế:</span> 0201961941</div>
+
       </div>
     </div>
   </section>
@@ -422,23 +435,23 @@ document.getElementById('priceForm').style.display='none';document.getElementByI
     <div class="footer-inner">
       <div class="footer-col">
         <h4>🏗️ Trần Hữu Minh</h4>
-        <p>Thách thức mọi nguồn nước!</p>
-        <p>Sơn Bả Chống Thấm Thiết Bị Điện Nước</p>
+        <p class="i18n" data-en="Conquering every water challenge!" data-zh="挑战一切渗水难题!">Thách thức mọi nguồn nước!</p>
+        <p class="i18n" data-en="Paint · Putty · Waterproofing · Electrical &amp; Water Equipment" data-zh="油漆 腻子 防水 水电设备">Sơn Bả Chống Thấm Thiết Bị Điện Nước</p>
       </div>
       <div class="footer-col">
-        <h4>📍 Địa chỉ</h4>
-        <p>Trụ sở: TDP Quyết Tiến, P. Nam Đồ Sơn, TP. Hải Phòng</p>
-        <p>CS1: 1434 Phạm Văn Đồng, P. Nam Đồ Sơn</p>
-        <p>CS2: Thôn Hà Hương, Xã Vĩnh Hòa, TP. Hải Phòng<br><a href="https://www.google.com/maps?q=20.703218,106.433465" target="_blank" rel="noopener" style="color:var(--gold)">📍 Bản đồ</a></p>
+        <h4 class="i18n" data-en="📍 Address" data-zh="📍 地址">📍 Địa chỉ</h4>
+        <p class="i18n" data-en="Head office: TDP Quyet Tien, Nam Do Son Ward, Hai Phong City" data-zh="总部: 海防市南涂山坊决进街区">Trụ sở: TDP Quyết Tiến, P. Nam Đồ Sơn, TP. Hải Phòng</p>
+        <p class="i18n" data-en="Branch 1: 1434 Pham Van Dong, Nam Do Son Ward" data-zh="分店1: 海防市南涂山坊范文同路1434号">CS1: 1434 Phạm Văn Đồng, P. Nam Đồ Sơn</p>
+        <p><span class="i18n" data-en="Branch 2: Ha Huong Hamlet, Vinh Hoa Commune, Hai Phong City" data-zh="分店2: 海防市永和社哈香村">CS2: Thôn Hà Hương, Xã Vĩnh Hòa, TP. Hải Phòng</span><br><a href="https://www.google.com/maps?q=20.703218,106.433465" target="_blank" rel="noopener" style="color:var(--gold)" class="i18n" data-en="📍 Map" data-zh="📍 地图">📍 Bản đồ</a></p>
       </div>
       <div class="footer-col">
-        <h4>📞 Liên hệ</h4>
+        <h4 class="i18n" data-en="📞 Contact" data-zh="📞 联系我们">📞 Liên hệ</h4>
         <p>☎️ <strong>0378.679.633</strong></p>
         <p>🌐 <a href="https://tranhuuminhvlxd.id.vn" style="color:var(--gold)">tranhuuminhvlxd.id.vn</a></p>
       </div>
     </div>
     <div class="footer-bot">
-      <p>&copy; 2026 CÔNG TY TNHH XD & TM TRẦN HỮU MINH. <strong>Thách thức mọi nguồn nước!</strong></p>
+      <p>&copy; 2026 <span class="i18n" data-en="TRAN HUU MINH CONSTRUCTION &amp; TRADE CO., LTD" data-zh="陈友明建筑贸易有限公司">CÔNG TY TNHH XD & TM TRẦN HỮU MINH</span>. <strong class="i18n" data-en="Conquering every water challenge!" data-zh="挑战一切渗水难题!">Thách thức mọi nguồn nước!</strong></p>
     </div>
   </div>
 </footer>
@@ -447,11 +460,11 @@ document.getElementById('priceForm').style.display='none';document.getElementByI
 <div class="float-contact">
   <a href="tel:0378679633" class="float-btn float-phone" title="Gọi ngay">
     <span>📞</span>
-    <span class="tooltip-text">Gọi 0378.679.633</span>
+    <span class="tooltip-text i18n" data-en="Call 0378.679.633" data-zh="致电 0378.679.633">Gọi 0378.679.633</span>
   </a>
   <a href="https://zalo.me/0378679633" target="_blank" class="float-btn float-zalo" title="Zalo">
     <span>💬</span>
-    <span class="tooltip-text">Chat Zalo</span>
+    <span class="tooltip-text i18n" data-en="Chat on Zalo" data-zh="Zalo 聊天">Chat Zalo</span>
   </a>
 </div>
 
