@@ -16,9 +16,9 @@ START = "<!-- PRODUCT-IMG-START -->"
 END = "<!-- PRODUCT-IMG-END -->"
 
 CAPTION = {
-    "vi": ("Sản phẩm", "Xem toàn bộ sản phẩm Munich", "/san-pham-munich.html"),
-    "en": ("Product", "See all Munich products", "/san-pham-munich.html"),
-    "zh": ("产品", "查看全部 Munich 产品", "/san-pham-munich.html"),
+    "vi": ("Sản phẩm", "Xem chi tiết sản phẩm", "/san-pham-munich.html"),
+    "en": ("Product", "Product details", "/san-pham-munich.html"),
+    "zh": ("产品", "查看产品详情", "/san-pham-munich.html"),
 }
 
 
@@ -29,6 +29,18 @@ def load_products():
         name, slug, img = m.groups()
         if os.path.exists(os.path.join(ROOT, img)):
             prods.append((name, slug, img))
+    return prods
+
+
+def product_href(slug):
+    """Trang sản phẩm riêng (san-pham/<slug>.html) nếu có, không thì trang danh mục."""
+    if os.path.exists(os.path.join(ROOT, "san-pham", slug + ".html")):
+        return f"/san-pham/{slug}.html"
+    return "/san-pham/"
+
+
+def _unused():
+    prods = []
     return prods
 
 
@@ -61,7 +73,7 @@ OVERRIDES = [
 def match(post_slug, prods):
     if not post_slug.startswith("munich-"):
         return None
-    by_slug = {slug: (name, img) for name, slug, img in prods}
+    by_slug = {slug: (name, img, slug) for name, slug, img in prods}
     for prefix, pslug in OVERRIDES:
         if post_slug.startswith(prefix) and pslug in by_slug:
             return by_slug[pslug]
@@ -69,26 +81,27 @@ def match(post_slug, prods):
     for c in post_codes:
         for name, slug, img in prods:
             if c in codes(slug) or c in codes(name):
-                return name, img
+                return name, img, slug
     return None
 
 
-def block(lang, name, img):
-    label, more, href = CAPTION[lang]
+def block(lang, name, img, pslug):
+    label, more, _ = CAPTION[lang]
+    href = product_href(pslug)
     return (f'{START}\n<figure style="margin:18px 0;text-align:center">'
-            f'<img src="/{img}" alt="{name}" loading="lazy" '
-            f'style="max-width:100%;width:420px;height:auto;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.12)">'
+            f'<a href="{href}"><img src="/{img}" alt="{name}" loading="lazy" '
+            f'style="max-width:100%;width:420px;height:auto;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.12)"></a>'
             f'<figcaption style="font-size:14px;color:#555;margin-top:6px">{label}: <strong>{name}</strong> · '
             f'<a href="{href}">{more}</a></figcaption></figure>\n{END}')
 
 
-def apply(path, lang, name, img):
+def apply(path, lang, name, img, pslug):
     try:
         html = open(path, encoding="utf-8").read()
     except UnicodeDecodeError:
         print(f"skip (not UTF-8): {os.path.relpath(path, ROOT)}")
         return False
-    b = block(lang, name, img)
+    b = block(lang, name, img, pslug)
     if START in html and END in html:
         out = re.sub(re.escape(START) + r".*?" + re.escape(END), b, html, flags=re.S)
     else:
@@ -111,10 +124,10 @@ def main():
         if not hit:
             unmatched.append(slug)
             continue
-        name, img = hit
+        name, img, pslug = hit
         for lang, folder in (("vi", "blog"), ("en", "en/blog"), ("zh", "zh/blog")):
             p = os.path.join(ROOT, folder, slug + ".html")
-            if os.path.exists(p) and apply(p, lang, name, img):
+            if os.path.exists(p) and apply(p, lang, name, img, pslug):
                 changed += 1
     print(f"product-image: updated {changed} file(s)")
     if unmatched:
