@@ -67,6 +67,7 @@ OVERRIDES = [
     ("munich-tile-g07", "munich-tile-g-7"),
     ("munich-walling", "munich-walling"),
     ("munich-g20-", "munich-g20-bo-25kg"),
+    ("munich-water-plug", "xi-mang-dong-cung-nhanh-munich-water-plug"),
 ]
 
 
