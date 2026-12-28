@@ -58,6 +58,7 @@ def codes(text):
 
 # Ghép cố định theo đầu tên bài (ưu tiên hơn ghép theo mã)
 OVERRIDES = [
+    ("munich-flex-sf", "chat-tram-khe-mot-thanh-phan-munich-flex-sf"),
     ("munich-epoxy-ep11", "son-munich-epoxy-ep11-he-lan"),
     ("munich-epoxy-resin", "keo-munich-epoxy-resin"),
     ("munich-grout-leving", "vua-tu-san-phang-munich-grout-leving"),
@@ -86,13 +87,25 @@ def match(post_slug, prods):
     return None
 
 
+def localized(lang, name, pslug):
+    """Bài en/zh: dẫn tới trang sản phẩm cùng ngôn ngữ (en/san-pham, zh/san-pham) và dùng tên đã dịch."""
+    if lang == "vi":
+        return name, product_href(pslug)
+    p = os.path.join(ROOT, lang, "san-pham", pslug + ".html")
+    if not os.path.exists(p):
+        return name, product_href(pslug)
+    m = re.search(r"<h1>(.*?)</h1>", open(p, encoding="utf-8").read(), re.S)
+    return (m.group(1).strip() if m else name), f"/{lang}/san-pham/{pslug}.html"
+
+
 def block(lang, name, img, pslug):
     label, more, _ = CAPTION[lang]
-    href = product_href(pslug)
+    name, href = localized(lang, name, pslug)
+    sep = "：" if lang == "zh" else ": "
     return (f'{START}\n<figure style="margin:18px 0;text-align:center">'
             f'<a href="{href}"><img src="/{img}" alt="{name}" loading="lazy" '
             f'style="max-width:100%;width:420px;height:auto;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.12)"></a>'
-            f'<figcaption style="font-size:14px;color:#555;margin-top:6px">{label}: <strong>{name}</strong> · '
+            f'<figcaption style="font-size:14px;color:#555;margin-top:6px">{label}{sep}<strong>{name}</strong> · '
             f'<a href="{href}">{more}</a></figcaption></figure>\n{END}')
 
 
