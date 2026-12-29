@@ -62,9 +62,21 @@
   </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/blog/index.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/blog/munich-flex-sf-tram-khe-khung-cua-khe-co-gian-truoc-tet-2026-12-28.html</loc>
@@ -1340,6 +1352,38 @@
   </url>
 
   <!-- I18N-SITEMAP-START -->
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/en/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/zh/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/munich-kyton-k101-chong-tham-tinh-the-tang-ham-be-nuoc-truoc-tet-2026-12-29.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/en/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/zh/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/son-lai-cong-tuong-rao-mat-tien-don-tet-thu-tu-cac-buoc-2026-12-29.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/en/blog/munich-flex-sf-tram-khe-khung-cua-khe-co-gian-truoc-tet-2026-12-28.html</loc>
     <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-flex-sf-tram-khe-khung-cua-khe-co-gian-truoc-tet-2026-12-28.html"/>
