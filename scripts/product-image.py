@@ -58,6 +58,7 @@ def codes(text):
 
 # Ghép cố định theo đầu tên bài (ưu tiên hơn ghép theo mã)
 OVERRIDES = [
+    ("munich-membrane-g68-", "munich-membrane-g68"),
     ("munich-clear-", "munich-clear"),
     ("munich-flex-sf", "chat-tram-khe-mot-thanh-phan-munich-flex-sf"),
     ("munich-epoxy-ep11", "son-munich-epoxy-ep11-he-lan"),
