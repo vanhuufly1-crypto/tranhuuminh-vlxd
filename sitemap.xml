@@ -62,9 +62,21 @@
   </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/blog/index.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/blog/munich-membrane-g68-mang-nhu-tuong-bitum-goc-nuoc-chong-tham-mai-san-ve-sinh-2027-01-01.html</loc>
@@ -1388,6 +1400,38 @@
   </url>
 
   <!-- I18N-SITEMAP-START -->
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/en/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/zh/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/munich-hf-bot-tang-cung-san-be-tong-nha-xuong-gara-2027-01-02.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/en/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tranhuuminhvlxd.id.vn/zh/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tranhuuminhvlxd.id.vn/en/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tranhuuminhvlxd.id.vn/zh/blog/bao-duong-be-tong-moi-do-khi-troi-hanh-kho-ret-tranh-nut-be-mat-2027-01-02.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://tranhuuminhvlxd.id.vn/en/blog/munich-membrane-g68-mang-nhu-tuong-bitum-goc-nuoc-chong-tham-mai-san-ve-sinh-2027-01-01.html</loc>
     <xhtml:link rel="alternate" hreflang="vi" href="https://tranhuuminhvlxd.id.vn/blog/munich-membrane-g68-mang-nhu-tuong-bitum-goc-nuoc-chong-tham-mai-san-ve-sinh-2027-01-01.html"/>
